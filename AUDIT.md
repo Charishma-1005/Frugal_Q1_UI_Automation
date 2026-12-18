@@ -1,16 +1,16 @@
-﻿# Q1 independent review
+# Q1 independent review
 
-Baseline 4 passed in 29.93 s. It did not prove the previous busy value, first pointer event, browser response body, visible rejection or successful retry. The revised suite checks these independently. No checkout threshold was relaxed.
+Seed 42 run 20261218T042826787463Z completed with 6 passed and 0 failed in 42.97 seconds. [Report](artifacts/final_run/20261218T042826787463Z/report.json) and [combined browser evidence](artifacts/final_run/20261218T042826787463Z/summary.json).
 
-Final unseeded run 20261218T035932213426Z completed with 6 passed in 35.18 s. [Report](artifacts/20261218T035932213426Z/report.json) and [combined browser evidence](artifacts/20261218T035932213426Z/summary.json).
+All six setup, call and teardown results passed. The summary matched the report and six event files. All nine PNGs opened at 1280 ? 720. The selected copy matches all 23 original files byte for byte. Seed 42 resets per case, so this run verifies delay enforcement at one selected value. The random range follows from the randint call in routes.py.
 
 All tests are in tests/test_shop.py. Paths below use automation/ for observer.js, pages.py and routes.py. Evidence comes from the linked run's events.json files, final and loading PNGs, and execution logs. The three rows below use the parameter names of test_quantity.
 
 | Test | Selected ms | Elapsed ms | First pointer-down ms | Double-click ms |
 |---|---:|---:|---:|---:|
-| test_quantity[valid] | 3939 | 3948.3 | 50.0 | 50.9 |
-| test_quantity[fractional] | 3886 | 3889.7 | 53.3 | 54.4 |
-| test_quantity[price] | 4156 | 4166.7 | 72.3 | 73.3 |
+| test_quantity[valid] | 4940 | 4954.3 | 49.8 | 50.6 |
+| test_quantity[fractional] | 4940 | 4958.7 | 54.2 | 55.1 |
+| test_quantity[price] | 4940 | 4949.1 | 56.6 | 57.4 |
 
 | Requirement | Implementation file | Test name | Execution evidence | Pass/fail | Missing work |
 |---|---|---|---|---|---|

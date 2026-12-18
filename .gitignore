@@ -1,5 +1,24 @@
 .venv/
 __pycache__/
 .pytest_cache/
-artifacts/
+*.tmp
+*.temp
+*.bak
+*.swp
+.playwright/
+ms-playwright/
+.cache/
+# Only the reviewed snapshot is eligible for Git.
+/artifacts/*
+!/artifacts/final_run/
+/artifacts/final_run/*
+!/artifacts/final_run/20261218T042826787463Z/
+/artifacts/final_run/20261218T042826787463Z/**
+!/artifacts/final_run/20261218T042826787463Z/report.json
+!/artifacts/final_run/20261218T042826787463Z/summary.json
+!/artifacts/final_run/20261218T042826787463Z/test_*/
+!/artifacts/final_run/20261218T042826787463Z/test_*/events.json
+!/artifacts/final_run/20261218T042826787463Z/test_*/execution.log
+!/artifacts/final_run/20261218T042826787463Z/test_*/loading.png
+!/artifacts/final_run/20261218T042826787463Z/test_*/final.png
 .env

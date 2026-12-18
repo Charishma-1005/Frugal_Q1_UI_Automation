@@ -1,0 +1,62 @@
+Attempt 1 failed Locator.dblclick: Timeout 350ms exceeded.
+Call log:
+  - waiting for locator("article").first.locator(".size")
+    - locator resolved to <button class="size">Size</button>
+  - attempting dblclick action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div>Blocked</div> intercepts pointer events
+    - retrying dblclick action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div>Blocked</div> intercepts pointer events
+    - retrying dblclick action
+      - waiting 100ms
+
+Attempt 2 failed Locator.dblclick: Timeout 350ms exceeded.
+Call log:
+  - waiting for locator("article").first.locator(".size")
+    - locator resolved to <button class="size">Size</button>
+  - attempting dblclick action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div>Blocked</div> intercepts pointer events
+    - retrying dblclick action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div>Blocked</div> intercepts pointer events
+    - retrying dblclick action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+
+Attempt 3 failed Locator.dblclick: Timeout 350ms exceeded.
+Call log:
+  - waiting for locator("article").first.locator(".size")
+    - locator resolved to <button class="size">Size</button>
+  - attempting dblclick action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div>Blocked</div> intercepts pointer events
+    - retrying dblclick action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div>Blocked</div> intercepts pointer events
+    - retrying dblclick action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+

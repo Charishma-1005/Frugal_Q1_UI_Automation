@@ -1,5 +1,15 @@
 # Fieldwork Supply | Frugal Q1
 
+This local shop exercises Frugal Q1 loading races and corrupted cart responses. FastAPI and Uvicorn serve independent JavaScript listing and cart modules. Python Playwright drives Chrome through pytest and pytest-asyncio.
+
+## Review the selected run
+
+[Report](artifacts/final_run/20261218T042826787463Z/report.json) ? [Summary](artifacts/final_run/20261218T042826787463Z/summary.json) ? [Screenshots and logs](artifacts/final_run/20261218T042826787463Z/) ? [Requirement audit](AUDIT.md)
+
+Expected result is six passing cases. The selected seed 42 run passed all six in 42.97 seconds. The valid update reaches $48.00. Both corruptions preserve $24.00 and display a rejection. The three controls cover hidden feedback, exhausted retries and successful retry after replacement. Interception warnings are expected in the retry tests.
+
+Only the reviewed copy under `artifacts/final_run/20261218T042826787463Z/` is allowed by .gitignore. Local reruns create separate timestamped folders. Run the summarizer after pytest finishes. It selects the latest top-level timestamp with a report and skips missing event files. Check that its printed path matches the pytest path before sharing. The nested review copy stays independent of local reruns.
+
 ## Reproduce in PowerShell
 
 Use Python 3.12 and installed Google Chrome. From the project root run

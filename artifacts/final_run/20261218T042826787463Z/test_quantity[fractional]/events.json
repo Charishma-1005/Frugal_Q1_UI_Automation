@@ -1,0 +1,207 @@
+{
+  "console": [
+    [
+      "error",
+      "Invalid cart response"
+    ]
+  ],
+  "exceptions": [],
+  "browser": [
+    "chrome",
+    "159.0.8154.113"
+  ],
+  "listing": {
+    "url": "http://127.0.0.1:58573/api/products",
+    "delay_ms": 4940,
+    "elapsed_ms": 4958.710599999904
+  },
+  "failures": [],
+  "initiation_ms": 54.200000000186265,
+  "double_click_ms": 55.09999999962747,
+  "before": {
+    "line": {
+      "id": 1,
+      "name": "Coastal tee",
+      "price": "24.00",
+      "size": "M",
+      "quantity": 1
+    },
+    "quantity": 1,
+    "total": "Total $24.00",
+    "alert": "",
+    "status": "",
+    "boundary": false,
+    "enabled": true
+  },
+  "cart_url": "http://127.0.0.1:58573/#cart",
+  "update": {
+    "url": "http://127.0.0.1:58573/api/cart/1",
+    "method": "PUT",
+    "request": {
+      "quantity": 2
+    },
+    "status": 200,
+    "original": {
+      "id": 1,
+      "name": "Coastal tee",
+      "price": "24.00",
+      "quantity": 2
+    },
+    "delivered": {
+      "id": 1,
+      "name": "Coastal tee",
+      "price": "24.00",
+      "quantity": 1.5
+    },
+    "point": "automation/routes.py update -> route.fulfill(json=delivered)",
+    "before_fulfill_ns": 7174000000000,
+    "fulfilled": true
+  },
+  "browser_response": {
+    "id": 1,
+    "name": "Coastal tee",
+    "price": "24.00",
+    "quantity": 1.5
+  },
+  "after": {
+    "line": {
+      "id": 1,
+      "name": "Coastal tee",
+      "price": "24.00",
+      "size": "M",
+      "quantity": 1
+    },
+    "quantity": 1,
+    "total": "Total $24.00",
+    "alert": "Update rejected. Previous quantity retained.",
+    "status": "",
+    "boundary": false,
+    "enabled": true
+  },
+  "alert_visible": true,
+  "events": [
+    {
+      "kind": "dom",
+      "data": {
+        "text": "Your cartEmpty",
+        "boundary": false
+      },
+      "ms": 40.10000000055879
+    },
+    {
+      "kind": "busy",
+      "data": {
+        "from": "false",
+        "to": "true"
+      },
+      "ms": 70.79999999981374
+    },
+    {
+      "kind": "loading",
+      "data": {
+        "busy": "true",
+        "skeletons": 2
+      },
+      "ms": 75.29999999981374
+    },
+    {
+      "kind": "dom",
+      "data": {
+        "text": "Your cartEmpty",
+        "boundary": false
+      },
+      "ms": 77.5
+    },
+    {
+      "kind": "busy",
+      "data": {
+        "from": "true",
+        "to": "false"
+      },
+      "ms": 5054.9000000003725
+    },
+    {
+      "kind": "gone",
+      "data": {
+        "busy": "false",
+        "ready": true
+      },
+      "ms": 5054.9000000003725
+    },
+    {
+      "kind": "pointerdown",
+      "data": true,
+      "ms": 5109.100000000559
+    },
+    {
+      "kind": "click",
+      "data": true,
+      "ms": 5109.4000000003725
+    },
+    {
+      "kind": "pointerdown",
+      "data": true,
+      "ms": 5109.799999999814
+    },
+    {
+      "kind": "click",
+      "data": true,
+      "ms": 5109.9000000003725
+    },
+    {
+      "kind": "dblclick",
+      "data": true,
+      "ms": 5110
+    },
+    {
+      "kind": "dom",
+      "data": {
+        "text": "Your cart\nCoastal tee / M\nQuantity  Update\n\nTotal $24.00",
+        "boundary": false
+      },
+      "ms": 5221.700000000186
+    },
+    {
+      "kind": "dom",
+      "data": {
+        "text": "Your cart\nCoastal tee / M\nQuantity  Update\n\nTotal $24.00\n\nUpdating",
+        "boundary": false
+      },
+      "ms": 5326.799999999814
+    },
+    {
+      "kind": "received",
+      "data": {
+        "id": 1,
+        "name": "Coastal tee",
+        "price": "24.00",
+        "quantity": 1.5
+      },
+      "ms": 5338.299999999814
+    },
+    {
+      "kind": "rejected",
+      "data": "Invalid cart response",
+      "ms": 5338.600000000559
+    },
+    {
+      "kind": "settled",
+      "data": {
+        "id": 1,
+        "name": "Coastal tee",
+        "price": "24.00",
+        "size": "M",
+        "quantity": 1
+      },
+      "ms": 5338.700000000186
+    },
+    {
+      "kind": "dom",
+      "data": {
+        "text": "Your cart\nCoastal tee / M\nQuantity  Update\n\nTotal $24.00\n\nUpdate rejected. Previous quantity retained.",
+        "boundary": false
+      },
+      "ms": 5339.299999999814
+    }
+  ]
+}

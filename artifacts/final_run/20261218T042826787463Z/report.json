@@ -1,0 +1,114 @@
+{
+  "exit_code": 0,
+  "seed": "42",
+  "tests": {
+    "tests/test_shop.py::test_quantity[valid]": {
+      "folder": "test_quantity[valid]",
+      "setup": {
+        "outcome": "passed",
+        "seconds": 4.264501700000437,
+        "error": null
+      },
+      "call": {
+        "outcome": "passed",
+        "seconds": 5.501944599999661,
+        "error": null
+      },
+      "teardown": {
+        "outcome": "passed",
+        "seconds": 0.23012520000065706,
+        "error": null
+      }
+    },
+    "tests/test_shop.py::test_quantity[fractional]": {
+      "folder": "test_quantity[fractional]",
+      "setup": {
+        "outcome": "passed",
+        "seconds": 2.988601600000038,
+        "error": null
+      },
+      "call": {
+        "outcome": "passed",
+        "seconds": 5.375510299999405,
+        "error": null
+      },
+      "teardown": {
+        "outcome": "passed",
+        "seconds": 0.2185098999998445,
+        "error": null
+      }
+    },
+    "tests/test_shop.py::test_quantity[price]": {
+      "folder": "test_quantity[price]",
+      "setup": {
+        "outcome": "passed",
+        "seconds": 2.863524200000029,
+        "error": null
+      },
+      "call": {
+        "outcome": "passed",
+        "seconds": 5.415759600000456,
+        "error": null
+      },
+      "teardown": {
+        "outcome": "passed",
+        "seconds": 0.1913635000000795,
+        "error": null
+      }
+    },
+    "tests/test_shop.py::test_breaker": {
+      "folder": "test_breaker",
+      "setup": {
+        "outcome": "passed",
+        "seconds": 2.7612189999999828,
+        "error": null
+      },
+      "call": {
+        "outcome": "passed",
+        "seconds": 1.0896048999993582,
+        "error": null
+      },
+      "teardown": {
+        "outcome": "passed",
+        "seconds": 0.17792300000019168,
+        "error": null
+      }
+    },
+    "tests/test_shop.py::test_hidden_rejection": {
+      "folder": "test_hidden_rejection",
+      "setup": {
+        "outcome": "passed",
+        "seconds": 2.8950126999998247,
+        "error": null
+      },
+      "call": {
+        "outcome": "passed",
+        "seconds": 5.203485900000487,
+        "error": null
+      },
+      "teardown": {
+        "outcome": "passed",
+        "seconds": 0.1718113999995694,
+        "error": null
+      }
+    },
+    "tests/test_shop.py::test_retry_replaces_detached_target": {
+      "folder": "test_retry_replaces_detached_target",
+      "setup": {
+        "outcome": "passed",
+        "seconds": 2.837070099999437,
+        "error": null
+      },
+      "call": {
+        "outcome": "passed",
+        "seconds": 0.4331426000007923,
+        "error": null
+      },
+      "teardown": {
+        "outcome": "passed",
+        "seconds": 0.32504489999973885,
+        "error": null
+      }
+    }
+  }
+}

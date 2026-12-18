@@ -1,0 +1,2 @@
+Listing {'url': 'http://127.0.0.1:58573/api/products', 'delay_ms': 4940}
+Cart interception {'url': 'http://127.0.0.1:58573/api/cart/1', 'method': 'PUT', 'request': {'quantity': 2}, 'status': 200, 'original': {'id': 1, 'name': 'Coastal tee', 'price': '24.00', 'quantity': 2}, 'delivered': {'id': 1, 'name': 'Coastal tee', 'price': '24.00', 'quantity': 1.5}, 'point': 'automation/routes.py update -> route.fulfill(json=delivered)', 'before_fulfill_ns': 7174000000000}

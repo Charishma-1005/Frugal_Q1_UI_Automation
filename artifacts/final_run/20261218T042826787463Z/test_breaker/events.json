@@ -1,0 +1,14 @@
+{
+  "console": [],
+  "exceptions": [],
+  "browser": [
+    "chrome",
+    "159.0.8154.113"
+  ],
+  "failures": [
+    "Locator.dblclick: Timeout 350ms exceeded.\nCall log:\n  - waiting for locator(\"article\").first.locator(\".size\")\n    - locator resolved to <button class=\"size\">Size</button>\n  - attempting dblclick action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div>Blocked</div> intercepts pointer events\n    - retrying dblclick action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div>Blocked</div> intercepts pointer events\n    - retrying dblclick action\n      - waiting 100ms\n",
+    "Locator.dblclick: Timeout 350ms exceeded.\nCall log:\n  - waiting for locator(\"article\").first.locator(\".size\")\n    - locator resolved to <button class=\"size\">Size</button>\n  - attempting dblclick action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div>Blocked</div> intercepts pointer events\n    - retrying dblclick action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div>Blocked</div> intercepts pointer events\n    - retrying dblclick action\n      - waiting 100ms\n    - waiting for element to be visible, enabled and stable\n",
+    "Locator.dblclick: Timeout 350ms exceeded.\nCall log:\n  - waiting for locator(\"article\").first.locator(\".size\")\n    - locator resolved to <button class=\"size\">Size</button>\n  - attempting dblclick action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div>Blocked</div> intercepts pointer events\n    - retrying dblclick action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div>Blocked</div> intercepts pointer events\n    - retrying dblclick action\n      - waiting 100ms\n    - waiting for element to be visible, enabled and stable\n"
+  ],
+  "events": []
+}
