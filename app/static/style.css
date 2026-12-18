@@ -1,0 +1,8 @@
+body {margin: 6vh auto; max-width: 860px; background:#f6f4ee; color:#173c34; font:18px system-ui}
+header {display:flex; justify-content:space-between; letter-spacing:2px; border-bottom:1px solid; padding:20px 0}
+article,#cart,.skeleton {background:white; padding:32px; margin:20px 0; border-radius:12px}
+.skeleton {height:135px; background:linear-gradient(110deg,#dde2de 35%,white,#dde2de 65%)}
+button,a {background:#165746; color:white; padding:12px 22px; border:none; border-radius:6px; cursor:pointer; font:inherit}
+button:disabled {opacity:.4}
+input {width:70px; padding:10px; font:inherit}
+[role=alert] {color:#a82d19}
